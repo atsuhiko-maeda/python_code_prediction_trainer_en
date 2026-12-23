@@ -6,65 +6,51 @@
 # <meta[option]>
 def _FC_():
     print("c")
-
 def _FB_():
     _FC_()
     print("b")
-
 def _FA_():
     _FB_()
     print("a")
-
 _FA_()
 # </meta[option]>
 # <meta[option]>
 def _FB_():
     print("b")
-
 def _FC_():
     print("c")
-
 def _FA_():
     print("a")
     _FB_()
     _FC_()
-
 _FA_()
 # </meta[option]>
 # <meta[option]>
 def _FD_():
     print("d")
-
 def _FC_():
     print("c")
-
 def _FB_():
     _FC_()
     print("b")
-
 def _FA_():
     _FB_()
     _FD_()
     print("a")
-
 _FA_()
 # </meta[option]>
 # <meta[option]>
 def _FD_():
     print("d")
-
 def _FC_():
     _FD_()
     print("c")
-
 def _FB_():
     _FC_()
     print("b")
-
 def _FA_():
     _FB_()
     print("a")
-
 _FA_()
 # </meta[option]>
 # </meta[select]>

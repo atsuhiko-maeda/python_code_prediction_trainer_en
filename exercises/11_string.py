@@ -23,7 +23,7 @@ print(_S_[1:4])# <meta[replace] p="1.0" target="1:4" with=["1:4","0:3","2:5"]/>
 # <meta[option]>
 _S_ = "_W_"
 n = 2# <meta[replace] p="1.0" target="2" with=["2","5","7"]/>
-print(f"_S_={_S_}, n={n}")# <meta[replace] p="0.3" target='f"' with=['"']/>
+print(f"_S_={_S_}, n={n}")# <meta[replace] p="0.3" target='f"' with=['f"','"']/>
 # </meta[option]>
 # </meta[select]>
 # </meta[replace]>
