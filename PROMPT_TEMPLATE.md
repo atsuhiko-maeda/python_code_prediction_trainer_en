@@ -7,9 +7,11 @@ In our study, one conversation was used for several topics in sequence; after th
 
 - The attached `MetaLangParser.js` is a parser that analyses meta-language tags embedded as comments in JavaScript or Python files and generates code-reading problems with variations.
 - It is used in a system for generating code-reading (output-prediction) problems for programming.
+- In the system, the user reads the generated code and enters the expected output.
 - The system provides an execution environment for the generated code; it runs the code, compares the result with the student's input, and judges the answer as correct or incorrect.
-- It is also possible to intentionally include variants that produce errors among the generated code variations.
-- Usage examples of the meta-language are given as comments at the end of `MetaLangParser.js`. Create `<file name, e.g. 33_function_global_var.py>` in the same style and structure.
+- It is also possible to intentionally include variants that produce errors among the generated code variations. Noticing that an error will occur is also an important skill; in the system, the user can indicate that the code produces an error.
+- First, read the code of `MetaLangParser.js` to understand the specification of the meta-language.
+- Next, read the usage examples given as comments at the end of `MetaLangParser.js`. Analyse what variations of code-reading problems they generate, and then create `<file name, e.g. 33_function_global_var.py>` in the same style and structure.
 - After generating the code, check it against the parser specification, and if there are any problems, correct them before producing the final output.
 
 Requirements for `<file name>`:
@@ -37,4 +39,4 @@ Requirements for `<file name>`:
 - Adjust the rate of error-producing variants through the probability `p` of the tags that produce them.
 - Replacements that only rename variables or functions usually need no checking.
 
-The prompt above is the English version of the prompt used in the study (written originally in Japanese). The full prompts for four topics are given in the appendix of the paper.
+The prompt above is based on the prompt used in the study (written originally in Japanese). The prompts for four topics are given in the appendix of the paper, and all prompts are in its supplementary material.
